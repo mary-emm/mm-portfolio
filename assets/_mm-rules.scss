@@ -54,7 +54,7 @@ pre.sourceCode { border-radius: 0; border-left-color: $gray-border; }
 .hero { padding: 2.5rem 0 1.5rem; max-width: 46rem; }
 .hero-title { font-family: $headings-font-family; font-size: $font-size-base * 2.75; font-weight: 700; line-height: 1.15; margin: 0; }
 .hero-title span { color: $primary; }
-.hero-lede { font-size: $font-size-base * 1.2; margin: .75rem 0 1.5rem; }
+.hero-lede { font-size: $font-size-base * 1.2; margin: .75rem 0 1.5rem; text-align: justify; }
 
 // buttons
 .btn-mm {
@@ -103,3 +103,5 @@ div.listing-description { font-size: 0.875rem; }
 .profile-pic { border-radius: 8px; }
 .center-caption figcaption { text-align: center !important; }
 .navbar-logo { border-radius: 20%; }
+
+.justify p { text-align: justify; }
